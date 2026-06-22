@@ -1,0 +1,15 @@
+{
+  "name": "vapeless",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A calm, motivational tracker that helps you cut down vape puffs day by day and quit for good.",
+  "scripts": {
+    "start": "npx serve .",
+    "deploy": "wrangler pages deploy . --project-name=vapeless --commit-dirty=true"
+  },
+  "keywords": ["quit-vaping", "habit-tracker", "health", "dashboard", "cloudflare-pages"],
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
